@@ -1,0 +1,7 @@
+{
+  "name": "EcoCampus Visitor System",
+  "description": "A fresh, green-themed visitor management system for schools with application processing and QR verification.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

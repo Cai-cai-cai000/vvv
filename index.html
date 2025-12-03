@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>访客申请管理</title>
+    <script src="./libs/tailwindcss.js"></script>
+    <link href="./libs/font-awesome.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#10b981',     // emerald-500
+                        'primary-light': '#d1fae5', // emerald-100
+                        'primary-dark': '#047857',  // emerald-700
+                        secondary: '#3b82f6',   // blue-500
+                        surface: '#f0fdf4',     // emerald-50
+                        'surface-card': '#ffffff',
+                        success: '#10b981',     // emerald-500
+                        warning: '#f59e0b',     // amber-500
+                        danger: '#ef4444',      // red-500
+                        info: '#3b82f6',        // blue-500
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #a7f3d0;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #34d399;
+        }
+        @keyframes scanLine {
+            0% { top: 0; }
+            100% { top: 100%; }
+        }
+        .scan-animation {
+            animation: scanLine 2s linear infinite;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+<body class="bg-surface text-gray-800 font-sans min-h-screen">
+    <div id="root"></div>
+<script type="module" src="./index.tsx"></script>
+</body>
+</html>
